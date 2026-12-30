@@ -1,11 +1,13 @@
 <div align="center">
 
-# 📡 MT_SW
+<img src="https://raw.githubusercontent.com/MT-SW/MT_SW_INTEGRATION/main/.github/logo.svg" alt="MT_SW" width="220">
+
+# MT_SW
 
 **Lokalna sieć mesh LoRa w województwie świętokrzyskim**
 **A local LoRa mesh network in the Świętokrzyskie voivodeship, Poland**
 
-[🌐 mt-sw.pl](https://mt-sw.pl) · [📱 Aplikacja / App](https://github.com/MT-SW/MT_SW_APP) · [🏠 Home Assistant](https://github.com/MT-SW/MT_SW_INTEGRATION)
+[🌐 mt-sw.pl](https://mt-sw.pl) · [📱 Aplikacja / App](https://github.com/MT-SW/MT_SW_APP) · [📟 Firmware](https://github.com/MT-SW/MT_SW_FIRMWARE) · [🏠 Home Assistant](https://github.com/MT-SW/MT_SW_INTEGRATION)
 
 [🇵🇱 **Po polsku**](#-po-polsku) · [🇬🇧 **English**](#-english)
 
@@ -23,7 +25,7 @@ MT_SW to **nieformalna, lokalna społeczność hobbystów**, która buduje i roz
 |---|---|---|
 | 📱 [**MT_SW_APP**](https://github.com/MT-SW/MT_SW_APP) | Aplikacja do radia: wiadomości, węzły, mapa i teren, planer łączy, SOS, aktualizacja radia | Android, Windows, macOS (procesory Apple), Linux, iPhone i iPad, przeglądarka |
 | 🏠 [**MT_SW_INTEGRATION**](https://github.com/MT-SW/MT_SW_INTEGRATION) | Integracja z Home Assistantem: encje i usługi, własny panel jak aplikacja, klient webowy | Home Assistant |
-| 📟 **MT_SW_FIRMWARE** | Nasze oprogramowanie urządzeń radiowych | radia LoRa |
+| 📟 [**MT_SW_FIRMWARE**](https://github.com/MT-SW/MT_SW_FIRMWARE) | Nasze oprogramowanie urządzeń radiowych | radia LoRa |
 
 Aplikacja i integracja powstają z myślą o naszej sieci, ale przydadzą się w każdej sieci tego typu. Działają z siecią Meshtastic®.
 
@@ -73,7 +75,7 @@ MT_SW is an **informal, local hobbyist community** building and growing a region
 |---|---|---|
 | 📱 [**MT_SW_APP**](https://github.com/MT-SW/MT_SW_APP) | The radio app: messages, nodes, map and terrain, link planner, SOS, radio updates | Android, Windows, macOS (Apple silicon), Linux, iPhone and iPad, web browser |
 | 🏠 [**MT_SW_INTEGRATION**](https://github.com/MT-SW/MT_SW_INTEGRATION) | Home Assistant integration: entities and services, an app-like panel, a web client | Home Assistant |
-| 📟 **MT_SW_FIRMWARE** | Our firmware for radio devices | LoRa radios |
+| 📟 [**MT_SW_FIRMWARE**](https://github.com/MT-SW/MT_SW_FIRMWARE) | Our firmware for radio devices | LoRa radios |
 
 The app and the integration are built for our network, but they are useful in any network of this kind. They work with the Meshtastic® network.
 
